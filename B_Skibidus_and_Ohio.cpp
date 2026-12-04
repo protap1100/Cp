@@ -1,0 +1,29 @@
+#include <bits/stdc++.h>
+using namespace std;
+
+int main() {
+    int t;
+    cin >> t;
+
+    while (t--) {
+        string s;
+        cin >> s;
+
+        int n = s.size();
+        bool ok = false;
+
+        for (int i = 1; i < n; i++) {
+            if (s[i] == s[i - 1]) {
+                ok = true;
+                break;
+            }
+        }
+
+        if (ok)
+            cout << 1 << '\n';
+        else
+            cout << n << '\n';
+    }
+
+    return 0;
+}
